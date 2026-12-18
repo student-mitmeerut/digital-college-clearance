@@ -96,7 +96,7 @@ Replace the username and password with your local MySQL credentials. Do not uplo
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/4yushjha/digital-college-clearance.git
+   git clone https://github.com/student-mitmeerut/E-Clearance.git
    ```
 
 2. Open the project in Eclipse or IntelliJ IDEA.
@@ -134,15 +134,7 @@ Replace the username and password with your local MySQL credentials. Do not uplo
 * Automatic clearance certificate generation.
 * Improved authentication and authorization.
 
-## Developer
 
-**Ayush Jha**
 
-B.Tech – Computer Science and Engineering
-Meerut Institute of Technology (MIT Meerut)
-
-GitHub: [@4yushjha](https://github.com/4yushjha)
-
----
 
 ⭐ If you find this project interesting, consider giving the repository a star!
